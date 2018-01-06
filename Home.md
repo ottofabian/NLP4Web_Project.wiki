@@ -1,9 +1,10 @@
-Welcome to the NLP4Web_Project wiki!
+Welcome to the NLP4Web Project wiki! :-)
 
 # Guidelines
+* Use the Kanban board for clear responsibilities & progress tracking
+* Use Github issues for bugs / missing features / etc.
 * Use feature branches
 * Write clean code and use comments if necessary
-* Use Github issues for bugs / missing features / etc.
 
 # Resources
 
