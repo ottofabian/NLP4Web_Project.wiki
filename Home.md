@@ -21,4 +21,5 @@ Welcome to the NLP4Web_Project wiki!
 ## Text data
 * Reuters corpus
 * https://lkml.org
+* http://www.anc.org/data/oanc/download/
 * ...
