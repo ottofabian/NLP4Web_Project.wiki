@@ -1,5 +1,10 @@
 Welcome to the NLP4Web_Project wiki!
 
+# Guidelines
+* Use feature branches
+* Write clean code and use comments if necessary
+* Use Github issues for bugs / missing features / etc.
+
 # Resources
 
 ## Papers
