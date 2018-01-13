@@ -20,10 +20,11 @@ Welcome to the NLP4Web Project wiki! :-)
 * CRFSuite
 
 ## Text data
-* Reuters corpus
-* https://lkml.org
-* http://www.anc.org/data/oanc/download/
-* ...
+* Primarily Twitter
+* Optional/Backup:
+* * http://www.anc.org/data/oanc/download/
+
+
 
 
 
