@@ -18,13 +18,13 @@ Excerpt from Statistics.txt:
 Statistics for Domain Politics
 So Jan 14 15:21:22 MEZ 2018
 General:
-* Time spent Crawling (s):                 124
-* Time spent Writing (s):                   11
+* Time spent Crawling (s):                 223
+* Time spent Writing (s):                   12
 * Number of Authors:                     20
-* Total Tweets:                      20,877
-* Total Chars:                    2,425,681
-* Average Tweets per Author:          1,043.00
-* Average Chars per Tweet:              116.00
+* Total Tweets:                      20,793
+* Total Chars:                    2,635,127
+* Average Tweets per Author:          1,039.00
+* Average Chars per Tweet:              126.00
 * *INFO: Embedded links probably count as chars*
 
 * Authors:                      
