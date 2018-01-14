@@ -1,5 +1,5 @@
 # Crawler
-Wrote Twittercrawler to fetch ca. 1000 tweets from specific twitteraccounts. Currently it can fetch up to 7 authors per run. After each run a 5 Minute break is required. [Edit 2018/1/14: Added Sleep Function. Specified Twitteraccounts will be crawled automatically.]
+Wrote Twittercrawler to fetch ca. 1000 tweets from specific twitteraccounts. Currently it can fetch up to 7 authors per run. After each run a 5 Minute break is required. [Edit 2018/1/14: Added Sleep Function. Specified Twitteraccounts will be crawled automatically. With current Version, 20 authors / >20,000 tweets can be crawled without pause. Also: Only original tweets are saved. Retweet]
 [Deprecated: At the moment the runs have to be manually initiated (no sleep timer yet).]
 
 ## How To configure
